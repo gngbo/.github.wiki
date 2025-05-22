@@ -1,0 +1,1 @@
+Video de la reunion de 6 de mayo 2025 [video](https://serp.servisofts.com/drive?path=%2Fvideos%2Flourenco%2F2025-05-06%2021-54-21.mp4)
