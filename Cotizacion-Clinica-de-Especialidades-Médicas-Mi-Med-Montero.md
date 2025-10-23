@@ -1,85 +1,111 @@
- Cotizacion SERP
+# Cotización SERP
 
 <img width="150" height="143" alt="image" src="https://github.com/user-attachments/assets/db85e760-6196-42e2-9501-c8c06bf4d5ad" />
 
-<h3 data-start="261" data-end="342" class=""><strong data-start="265" data-end="342">COTIZACIÓN FORMAL DE SISTEMA DE GESTION EMPRESARIAL</strong></h3>
-<p data-start="344" data-end="519" class=""><strong data-start="344" data-end="356">Cliente:</strong>Clinica de Especialidades Medicas Mi Med Montero<br data-start="377" data-end="380">
-<strong data-start="380" data-end="390">Fecha:</strong> 23 de octubre de 2025<br data-start="409" data-end="412">
-<strong data-start="412" data-end="442">Vigencia de la cotización:</strong> 30 días<br data-start="450" data-end="453">
-<strong data-start="453" data-end="481">Propuesta elaborada por:</strong> Servisfots Srl.</p>
-<hr data-start="521" data-end="524" class="">
-<h3 data-start="526" data-end="566" class=""><strong data-start="530" data-end="566">Descripción General del Proyecto</strong></h3>
-<p data-start="568" data-end="716" class="">Sistema de Gestion Empresarial. El sistema contará con:</p>
-<ul data-start="718" data-end="1089">
-<li data-start="718" data-end="814" class="">
-<p data-start="720" data-end="814" class="">Manejo total de contabilidad como ser: Plan de Cuentas, Libro Diario, Asientos Contables, Cuentas T, Balance general.</p>
-</li>
-<li data-start="815" data-end="881" class="">
-<p data-start="817" data-end="881" class="">Manejo de Inventario.</p>
-</li>
-<li data-start="882" data-end="917" class="">
-<p data-start="884" data-end="917" class="">Gestion de empleados y medicos(Horarios,Disponibilidad,Honorarios)</p>
-</li>
-<li data-start="918" data-end="979" class="">
-<p data-start="920" data-end="979" class="">Roles diferenciados para <strong data-start="945" data-end="959">Operadores</strong> y <strong data-start="962" data-end="978">Supervisores</strong>.</p>
-</li>
-<li data-start="980" data-end="1044" class="">
-<p data-start="982" data-end="1044" class="">Manejo de Laboratorio.</p>
-</li>
-<li data-start="1045" data-end="1089" class="">
-<p data-start="1047" data-end="1089" class="">Base de datos de productos (medicamentos).</p>
-</li>
-</ul>
-<hr data-start="1091" data-end="1094" class="">
-<h3 data-start="1096" data-end="1123" class=""><strong data-start="1100" data-end="1123">Módulos del Sistema</strong></h3>
+### **COTIZACIÓN FORMAL DE SISTEMA DE GESTIÓN EMPRESARIAL**
 
-<h4 data-start="1867" data-end="1898" class=""> <strong data-start="1875" data-end="1898">Módulo de Productos</strong></h4>
-<ul data-start="1899" data-end="2048">
-<li data-start="1899" data-end="1993" class="">
-<p data-start="1901" data-end="1993" class="">Base de datos de medicamentos: nombre, principio activo, presentación, indicaciones, precio.</p>
-</li>
-</ul>
-<h4 data-start="1867" data-end="1898" class=""> <strong data-start="1875" data-end="1898">Módulo de Contabilidad</strong></h4>
-<ul data-start="1899" data-end="2048">
-<li data-start="1899" data-end="1993" class="">
-<p data-start="1901" data-end="1993" class="">Contabilidad completa: Plan de cuentas, Asientos Contables, Balance General, Cuentas T, Libro Diario.</p>
-</li>
-</ul>
-<h4 data-start="1867" data-end="1898" class=""> <strong data-start="1875" data-end="1898">Módulo de Medicos</strong></h4>
-<ul data-start="1899" data-end="2048">
-<li data-start="1899" data-end="1993" class="">
-<p data-start="1901" data-end="1993" class="">Gestion de Medicos: Precios de consulta, especialidades, horarios, honorarios.</p>
-</li>
-</ul>
-<h4 data-start="1867" data-end="1898" class=""> <strong data-start="1875" data-end="1898">Módulo de Laboratorios</strong></h4>
-<ul data-start="1899" data-end="2048">
-<li data-start="1899" data-end="1993" class="">
-<p data-start="1901" data-end="1993" class="">Base de datos de Laboratorios: nombre, indicaciones, precio.</p>
-</li>
-</ul>
+**Cliente:** Clínica de Especialidades Médicas *Mi Med Montero*  
+**Fecha:** 23 de octubre de 2025  
+**Vigencia de la cotización:** 30 días  
+**Propuesta elaborada por:** Servisofts S.R.L.
 
-<hr data-start="2050" data-end="2053" class="">
-<h3 data-start="2055" data-end="2085" class=""><strong data-start="2059" data-end="2085">Tecnologías Propuestas</strong></h3>
-<ul data-start="2087" data-end="2463">
-<li data-start="2087" data-end="2122" class="">
-<p data-start="2089" data-end="2122" class=""><strong data-start="2089" data-end="2102">Frontend:</strong> ReactJS </p>
-</li>
-<li data-start="2123" data-end="2166" class="">
-<p data-start="2125" data-end="2166" class=""><strong data-start="2125" data-end="2137">Backend:</strong>Java </p>
-</li>
-<li data-start="2167" data-end="2200" class="">
-<p data-start="2169" data-end="2200" class=""><strong data-start="2169" data-end="2187">Base de datos:</strong> PostgreSQL</p>
-</li>
-<li data-start="2273" data-end="2362" class="">
-<p data-start="2275" data-end="2362" class=""><strong data-start="2275" data-end="2309">Almacenamiento de grabaciones:</strong> Servidor Servisofts u otro servicio de almacenamiento escalable</p>
-</li>
+---
 
-</ul>
+### **Descripción General del Proyecto**
+
+El presente proyecto consiste en el desarrollo e implementación de un **Sistema de Gestión Empresarial (SERP)**, diseñado específicamente para cubrir las necesidades administrativas, contables y operativas de la clínica.  
+
+El sistema estará orientado a optimizar procesos internos, centralizar la información y ofrecer una interfaz amigable que permita al personal médico y administrativo gestionar de forma eficiente las diferentes áreas de la institución.  
+
+El sistema contará con las siguientes funcionalidades principales:
+
+- **Manejo total de contabilidad:**  
+  Plan de Cuentas, Libro Diario, Asientos Contables, Cuentas T y Balance General.  
+  El módulo permitirá el registro automatizado de movimientos, generación de reportes financieros y control de flujos contables.
+
+- **Manejo de inventario:**  
+  Control de ingreso, salida y existencias de medicamentos e insumos médicos.  
+
+- **Gestión de empleados y médicos:**  
+  Administración de horarios, disponibilidad, especialidades, honorarios y pagos.  
+
+- **Roles diferenciados:**  
+  Roles de **Operadores** (personal administrativo) y **Supervisores** (jefes de área o gerentes).  
+  Cada rol contará con niveles de acceso y permisos específicos, garantizando la seguridad de los datos.
+
+- **Manejo de Laboratorio:**  
+  Registro y control de exámenes realizados, costos, y facturación asociada.  
 
 
-<hr data-start="3647" data-end="3650" class="">
-<h3 data-start="3652" data-end="3679" class=""><strong data-start="3656" data-end="3679">Condiciones de Pago</strong></h3>
-<ul data-start="3681" data-end="3831">
-<li data-start="3770" data-end="3831" class="">
-<p data-start="3772" data-end="3831" class="">La suscripcion mensual tiene un costo de 2500bs.</p>
-</li>
+- **Base de datos de productos (medicamentos):**  
+  Catálogo completo de medicamentos, con información de precios, proveedor y existencia en inventario.
+
+---
+
+### **Módulos del Sistema**
+
+#### **Módulo de Productos**
+- Base de datos de medicamentos: nombre comercial, principio activo, presentación, dosis, indicaciones, precio, proveedor y fecha de vencimiento.  
+- Posibilidad de búsqueda rápida por nombre o código.  
+- Gestión de stock, entradas y salidas automáticas al realizar ventas o recetas.
+
+#### **Módulo de Contabilidad**
+- Contabilidad completa: Plan de Cuentas, Asientos Contables, Balance General, Cuentas T y Libro Diario.  
+- Generación automática de reportes contables y financieros mensuales o anuales.  
+- Exportación de datos en formato Excel o PDF.  
+- Integración directa con el módulo de ventas, compras y pagos para un flujo contable automatizado.  
+
+- **Pagos por QR integrados:** El sistema permitirá la emisión de códigos QR para que los pacientes realicen pagos directos mediante plataformas bancarias o billeteras móviles, registrando automáticamente las transacciones en la contabilidad.
+
+#### **Módulo de Médicos**
+- Registro de datos personales, especialidades, horarios disponibles y tarifas por consulta.  
+- Control de honorarios, comisiones y pagos realizados.   
+- **Pagos por QR:** Los pacientes podrán abonar sus consultas médicas directamente desde el sistema mediante un código QR generado al momento de la atención, agilizando el proceso de cobro y reduciendo errores administrativos.
+
+#### **Módulo de Laboratorios**
+- Base de datos de laboratorios, estudios disponibles, precios y tiempos de entrega.   
+- **Pagos por QR:** Integración con pasarelas de pago para facilitar el cobro inmediato de análisis o estudios, generando comprobantes automáticos.
+
+---
+
+### **Tecnologías Propuestas**
+
+- **Frontend:** ReactJS  
+- **Backend:** Java (con Servisofts Framework)  
+- **Base de Datos:** PostgreSQL  
+---
+
+### **Condiciones de Pago**
+
+- **Suscripción mensual:** 2.500 Bs  
+  Incluye:
+  - Hosting y mantenimiento del sistema en la nube.  
+  - Soporte técnico y actualizaciones permanentes.  
+  - Capacitación inicial al personal designado.  
+  - Copias de seguridad automáticas.  
+
+**Nota:**  
+La instalación y configuración inicial no tiene costo adicional.  
+Cualquier desarrollo extra o módulo personalizado podrá ser presupuestado de manera independiente.
+
+---
+
+### **Vistas del sistema**
+
+**Login:**
+<img width="1301" height="913" alt="image" src="https://github.com/user-attachments/assets/6b51ff76-1986-457d-befd-90c0a484691d" />
+
+**Pantalla principal:**
+<img width="1912" height="903" alt="image" src="https://github.com/user-attachments/assets/6b9dde60-6dc1-4862-9248-655292cc2cff" />
+
+**Control de inventario:**
+<img width="1660" height="767" alt="image" src="https://github.com/user-attachments/assets/5351c4ad-92f6-435a-8316-03012fcf9249" />
+
+**Sistema Contable:**
+<img width="1123" height="910" alt="image" src="https://github.com/user-attachments/assets/d10c6687-eae7-4705-bf71-a7ab09078eb2" />
+
+<img width="1325" height="902" alt="image" src="https://github.com/user-attachments/assets/09b13e1e-d207-4e9e-9b11-8899734991af" />
+
+
+  
+
