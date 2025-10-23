@@ -4,7 +4,7 @@
 
 ### **COTIZACIÓN FORMAL DE SISTEMA DE GESTIÓN EMPRESARIAL**
 
-**Cliente:** Clínica de Especialidades Médicas *Mi Med Montero*  
+**Cliente:** Clínica *SUMIMED SRL*  
 **Fecha:** 23 de octubre de 2025  
 **Vigencia de la cotización:** 30 días  
 **Propuesta elaborada por:** Servisofts S.R.L.
